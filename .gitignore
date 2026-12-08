@@ -40,3 +40,7 @@ __pycache__/
 
 # Build artifacts from the LaTeX CV template
 /academic/cv-editor/build/
+/academic/cv-editor/*.aux
+/academic/cv-editor/*.fdb_latexmk
+/academic/cv-editor/*.fls
+/academic/cv-editor/*.log
